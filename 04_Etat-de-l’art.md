@@ -1,8 +1,7 @@
 ## 04_1_De l’enregistrement et de l’exploitation de données hétérogènes massives
 
-Même si le bureau d’études bâtiment du laboratoire de Clermont-Ferrand du Cerema utilise toujours dans ses projets d’instrumentation des capteurs enregistreurs autonomes, il a commencé à s’intéresser au concept de l’internet des objets (IOT – Internet of Things), déployant un réseau de capteurs connectés sur son propre site 
-> 1 Côté énergie, le bâtiment du laboratoire utilise le gaz de ville, 6 circuits de chauffage alimentant prêt de 150 
-> radiateurs. L’installation est régulée au format MODBUS/RS485 par un ensemble d’automates.. 
+Même si le bureau d’études bâtiment du laboratoire de Clermont-Ferrand du Cerema utilise toujours dans ses projets d’instrumentation des capteurs enregistreurs autonomes, il a commencé à s’intéresser au concept de l’internet des objets (IOT – Internet of Things), déployant un réseau de capteurs connectés sur son propre site.
+> Côté énergie, le bâtiment du laboratoire utilise le gaz de ville, 6 circuits de chauffage alimentant prêt de 150 radiateurs. L’installation est régulée au format MODBUS/RS485 par un ensemble d’automates.. 
 
 Si le laboratoire de Clermont-Ferrand a choisi de développer ses propres capteurs, ce n’est pas pour concurrencer les produits commerciaux existants sur le marché mais pour en maîtriser les aspects métrologiques et conserver une autonomie dans le champ de la mesure physique de paramètres climatiques, qui est une de nos forces historiques2. L’idée était de s’intéresser de près au fonctionnement logiciel des smart grids, appelés à s’unir dans un futur pas si lointain au sein d’un gigantesque internet de l’énergie.
 Ce réseau d’agents « intelligents », communiquant au format TCPIP, s’appuie sur l’infrastructure RJ45 qui équipe le bâtiment du laboratoire. Il a été retenu d’adresser les questions filaires en premier lieu car les infrastructures filaires sont très répandues, quelle soit de type ethernet ou de type électrique avec une couche de courants porteurs. Toutefois, vu la modularité des objets dont on dispose, il est très facile d’envisager d’autres modes de communication tel que le wifi ou la radio.
