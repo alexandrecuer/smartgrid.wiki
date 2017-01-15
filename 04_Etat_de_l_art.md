@@ -21,7 +21,9 @@ En effet, l’enjeu est bel et bien de disposer de gros volumes de données pour
 
 Plusieurs moteurs ont été testés dont le fameux RRDTools de Tobias Oetiker, qui présente le désavantage de perdre en précision lorsqu’on s’intéresse à des données anciennes, et Timestore, outil développé en C par Mike Stirling dans les années 2013, aisément accessible en lecture/écriture depuis un serveur HTTP via des requêtes PHP. Timestore est une vraie innovation de rupture. Sur la base d’échanges de données au format JSON, un rendu graphique excessivement fluide est assuré par la bibliothèque AJAX Flot.js. Structurellement, Timestore garantit des temps de requêtes fixes, totalement indépendants du volume d’informations à afficher. De plus, contrairement à RRDTools, cette base est non destructive et conserve l’intégralité des données.
 
-Timestore est le moteur de l’excellent projet Emoncms , logiciel de monitoring énergétique open source développé par l’équipe d’Energy Monitor, projet collaboratif très dynamique mobilisant une quinzaine de développeurs de diverses nationalités : https://openenergymonitor.org/emon/
+Timestore est le moteur de l’excellent projet Emoncms , logiciel de monitoring énergétique open source développé par l’équipe d’Energy Monitor, projet collaboratif très dynamique mobilisant une quinzaine de développeurs de diverses nationalités : 
+
+https://openenergymonitor.org/emon/
 
 Emoncms est totalement orienté objet et son architecture logicielle repose sur un port PHP recevant tout le trafic entrant pour l’orienter vers divers modules de traitement, en vue d’un enregistrement dans des flux de données, ou de visualisation.
 
