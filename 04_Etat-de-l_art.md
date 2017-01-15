@@ -22,3 +22,5 @@ Plusieurs moteurs ont été testés dont le fameux RRDTools de Tobias Oetiker, q
 Timestore est le moteur de l’excellent projet Emoncms , logiciel de monitoring énergétique open source développé par l’équipe d’Energy Monitor, projet collaboratif très dynamique mobilisant une quinzaine de développeurs de diverses nationalités : https://openenergymonitor.org/emon/
 
 Emoncms est totalement orienté objet et son architecture logicielle repose sur un port PHP recevant tout le trafic entrant pour l’orienter vers divers modules de traitement, en vue d’un enregistrement dans des flux de données, ou de visualisation.
+
+![@emoncms.org](https://github.com/alexandrecuer/smartgrid/blob/master/images/ch4/emoncms_front.png)
