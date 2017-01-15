@@ -1,4 +1,4 @@
-# Etat de l'art
+# 04 Etat de l'art
 ## 04.1 De l’enregistrement et de l’exploitation de données hétérogènes massives
 
 Même si le bureau d’études bâtiment du laboratoire de Clermont-Ferrand du Cerema utilise toujours dans ses projets d’instrumentation des capteurs enregistreurs autonomes, il a commencé à s’intéresser au concept de l’internet des objets (IOT – Internet of Things), déployant un réseau de capteurs connectés sur son propre site.
