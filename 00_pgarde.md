@@ -1,6 +1,6 @@
-<font size=2>ACRONYME DU PROJET : RnBSG</font>
+ACRONYME DU PROJET : 
 
-NOM DU PROJET : Road and Building Smart Grid
+NOM DU PROJET :  smart grid thermique
 
 Porteur de la proposition de projet : Cerema Centre Est/Département Laboratoire de Clermont-Ferrand (DLCF)
 
