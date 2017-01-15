@@ -44,3 +44,5 @@ La connectivité avec le monde industriel n’a pas été laissée de côté, Em
 ![monitoring d'une chaufferie \label{chaufferie})](chaufferie.jpg)
 
 Le laboratoire de Clermont-Ferrand utilise donc son propre site et ses équipements comme une plate-forme de tests grandeur nature dédiée au suivi et à la régulation énergétique, le monitoring temps réel permettant d’apprécier finement le besoin en énergie du bâtiment.
+
+***
