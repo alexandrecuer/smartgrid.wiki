@@ -1,7 +1,10 @@
 % **  Vers des smartgrid thermiques.... **
-% Porteur de la proposition de projet : Cerema Centre Est/Département Laboratoire de Clermont-Ferrand (DLCF)
+% Porteur de la proposition de projet : 
+% Cerema Centre Est/Département Laboratoire de Clermont-Ferrand (DLCF)
+% ![](logos/Logo_Cerema_cle4e5868.jpg) 
+
 +----------------------------+-------+
-| ![](logos/Logo_Cerema_cle4e5868.jpg)                   | etc... |
+|                   | etc... |
 +===+===+
 | Plusieurs lignes de texte  | - liste |
 | dans la même cellule, mais | - à puces |
