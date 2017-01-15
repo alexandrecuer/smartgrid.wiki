@@ -1,4 +1,4 @@
-# 02 cas d'usages
+# 02 Cas d'usages
 
 A rédiger
 
