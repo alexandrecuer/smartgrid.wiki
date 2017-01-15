@@ -27,6 +27,10 @@ Timestore est le moteur de l’excellent projet Emoncms, logiciel de monitoring 
 
 Emoncms (cf figure \label{emonfront} {@fig:emonfront}) est totalement orienté objet et son architecture logicielle repose sur un port PHP recevant tout le trafic entrant pour l’orienter vers divers modules de traitement, en vue d’un enregistrement dans des flux de données, ou de visualisation.
 
+[image]: emoncms_front.png "versions mobile en PC d'EmonCMS" 
+![Alt text][] 
+A reference to the [image](#image).
+
 ![version mobile et PC d'emoncms \ref{emonfront}](emoncms_front.png) {#fig:emonfront}
 
 La rapidité d’Emoncms est véritablement impressionnante, même avec des pas de discrétisation très faibles de l’ordre de quelques secondes, grâce à l’utilisation conjointe de Timestore et d’une base de données clef-valeur nommée REDIS, développée depuis 2009 par Salvatore Sanfilippo. REDIS est un système en mémoire à très haute performance, particulièrement bien adapté pour les réseaux sociaux dont le fonctionnement exige une scalabilité sans faille. REDIS permet de conserver l'intégralité des informations en RAM, et donc d’éviter les accès disques, particulièrement coûteux.
