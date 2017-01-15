@@ -32,6 +32,6 @@ Pour dépasser le strict cadre routier, on envisage ainsi de s'intéresser à l'
 
 La boucle d’eau tempérée ou le réseau de chaleur peuvent être alimentés par de multiples sources d’énergie (géothermie, récupération, biomasse...) qu'il faudra étudier.
 
-![Schéma de fonctionnement en hiver](fonc_hiver.png)
+![Schéma de fonctionnement en hiver](fonc_hiver.ps)
 
 ***
