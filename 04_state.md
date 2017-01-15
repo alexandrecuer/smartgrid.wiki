@@ -27,7 +27,7 @@ Timestore est le moteur de l’excellent projet Emoncms, logiciel de monitoring 
 
 Emoncms est totalement orienté objet et son architecture logicielle repose sur un port PHP recevant tout le trafic entrant pour l’orienter vers divers modules de traitement, en vue d’un enregistrement dans des flux de données, ou de visualisation.
 
-<img src=emonhub.jpg>
+![fichier log de emonhub](emonhub.jpg)
 
 ![monitoring d'une chaufferie](chaufferie.jpg)
 
