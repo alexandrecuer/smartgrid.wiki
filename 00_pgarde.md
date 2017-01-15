@@ -1,4 +1,4 @@
-<font size=25>ACRONYME DU PROJET : RnBSG</font>
+<font size=2>ACRONYME DU PROJET : RnBSG</font>
 
 NOM DU PROJET : Road and Building Smart Grid
 
