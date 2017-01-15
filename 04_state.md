@@ -31,16 +31,16 @@ Emoncms (cf figure \ref{emonfront}) est totalement orienté objet et son archite
 
 La rapidité d’Emoncms est véritablement impressionnante, même avec des pas de discrétisation très faibles de l’ordre de quelques secondes, grâce à l’utilisation conjointe de Timestore et d’une base de données clef-valeur nommée REDIS, développée depuis 2009 par Salvatore Sanfilippo. REDIS est un système en mémoire à très haute performance, particulièrement bien adapté pour les réseaux sociaux dont le fonctionnement exige une scalabilité sans faille. REDIS permet de conserver l'intégralité des informations en RAM, et donc d’éviter les accès disques, particulièrement coûteux.
 
-Emoncms a été développé pour s’intégrer parfaitement dans l’écosystème de l’internet des objets. Il dispose d’un service Python appelé EmonHub lui permettant d’envoyer et de recevoir des messages MQTT (MQ Telemetry Transport) via le broker opensource Mosquitto. Cette fonctionnalité offre la possibilité d’utiliser Node-RED (cf figure \ref{nodered}), éditeur graphique pour l’internet des objets, développé par IBM sous Node.js, environnement bas niveau permettant d'exécuter du javascript non plus dans le navigateur mais sur le serveur. Node-RED permet de créer très simplement des liens Machine to Machine (M2M) entre objets communiquant. On peut ainsi envisager d’exploiter au sein d’Emoncms un certain nombre de ressources extérieures, comme des données météo opensource.
+Emoncms a été développé pour s’intégrer parfaitement dans l’écosystème de l’internet des objets. Il dispose d’un service Python appelé EmonHub (cf image \ref{emonhub}) lui permettant d’envoyer et de recevoir des messages MQTT (MQ Telemetry Transport) via le broker opensource Mosquitto. Cette fonctionnalité offre la possibilité d’utiliser Node-RED (cf figure \ref{nodered}), éditeur graphique pour l’internet des objets, développé par IBM sous Node.js, environnement bas niveau permettant d'exécuter du javascript non plus dans le navigateur mais sur le serveur. Node-RED permet de créer très simplement des liens Machine to Machine (M2M) entre objets communiquant. On peut ainsi envisager d’exploiter au sein d’Emoncms un certain nombre de ressources extérieures, comme des données météo opensource.
 
 > http://openweathermap.org/ ou https://www.wunderground.com
 
 ![interface graphique du logiciel opensource NodeRED diffusé par IBM \label{nodered}](NodeRED.jpg)
 
-La connectivité avec le monde industriel n’a pas été laissée de côté, EmonHub étant doté d’un module permettant la communication avec les automates au format Modbus ou RS485 qui sont très répandus dans le domaine de la gestion technique du bâtiment.
+La connectivité avec le monde industriel n’a pas été laissée de côté, EmonHub étant doté d’un module permettant la communication avec les automates au format Modbus ou RS485 qui sont très répandus dans le domaine de la gestion technique du bâtiment (cf image \ref{chaufferie}).
 
-![fichier log de emonhub](emonhub.jpg)
+![fichier log de emonhub \label{emonhub}](emonhub.jpg)
 
-![monitoring d'une chaufferie](chaufferie.jpg)
+![monitoring d'une chaufferie \label{chaufferie})](chaufferie.jpg)
 
 Le laboratoire de Clermont-Ferrand utilise donc son propre site et ses équipements comme une plate-forme de tests grandeur nature dédiée au suivi et à la régulation énergétique, le monitoring temps réel permettant d’apprécier finement le besoin en énergie du bâtiment.
