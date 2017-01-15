@@ -29,4 +29,6 @@ Emoncms est totalement orienté objet et son architecture logicielle repose sur 
 
 <img src=emonhub.jpg>
 
+![monitoring d'une chaufferie](chaufferie.jpg)
+
 test
