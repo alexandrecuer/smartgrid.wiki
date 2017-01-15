@@ -28,7 +28,9 @@ Ce volet énergétique est, depuis mi 2015 le sujet d’étude de la thèse de G
 
 Une troisième thèse est à venir prochainement (Antoine Océane), sous le patronage conjoint du laboratoire de Clermont-Ferrand et de l’équipe géothermie du département géotechnique, environnement, risques naturels et sciences de la terre de l’IFSTTAR (Sébastien Burlon et Philippe Reiffsteck). Cette thèse adressera plus particulièrement les questions des techniques de stockage et d'échange de l'énergie géothermique pour des applications aux bâtiments et aux infrastructures.
 
-Pour dépasser le strict cadre routier, on envisage ainsi de s'intéresser à l'équilibre énergétique de l'ensemble constitué par un réseau routier (comprenant des zones de parking et des voiries urbaines) doté de ses dispositifs de récupération d'énergie et couplé à un réseau de chaleur ou à une boucle d’eau tempérée4, eux-mêmes connectés à des bâtiments.
+Pour dépasser le strict cadre routier, on envisage ainsi de s'intéresser à l'équilibre énergétique de l'ensemble constitué par un réseau routier (comprenant des zones de parking et des voiries urbaines) doté de ses dispositifs de récupération d'énergie et couplé à un réseau de chaleur ou à une boucle d’eau tempérée, eux-mêmes connectés à des bâtiments.
+
+> http://www.ecome.fr/qu-est-ce-qu-une-boucle-d-eau-temperee--_l_FR_r_69.html
 
 La boucle d’eau tempérée ou le réseau de chaleur peuvent être alimentés par de multiples sources d’énergie (géothermie, récupération, biomasse...) qu'il faudra étudier.
 
