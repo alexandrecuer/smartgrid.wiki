@@ -29,6 +29,14 @@ Emoncms est totalement orienté objet et son architecture logicielle repose sur 
 
 ![version mobile et PC d'emoncms](emoncms_front.png)
 
+La rapidité d’Emoncms est véritablement impressionnante, même avec des pas de discrétisation très faibles de l’ordre de quelques secondes, grâce à l’utilisation conjointe de Timestore et d’une base de données clef-valeur nommée REDIS, développée depuis 2009 par Salvatore Sanfilippo. REDIS est un système en mémoire à très haute performance, particulièrement bien adapté pour les réseaux sociaux dont le fonctionnement exige une scalabilité sans faille. REDIS permet de conserver l'intégralité des informations en RAM, et donc d’éviter les accès disques, particulièrement coûteux.
+
+Emoncms a été développé pour s’intégrer parfaitement dans l’écosystème de l’internet des objets. Il dispose d’un service Python appelé EmonHub lui permettant d’envoyer et de recevoir des messages MQTT (MQ Telemetry Transport) via le broker opensource Mosquitto. Cette fonctionnalité offre la possibilité d’utiliser Node-RED, éditeur graphique pour l’internet des objets, développé par IBM sous Node.js, environnement bas niveau permettant d'exécuter du javascript non plus dans le navigateur mais sur le serveur. Node-RED permet de créer très simplement des liens Machine to Machine (M2M) entre objets communiquant. On peut ainsi envisager d’exploiter au sein d’Emoncms un certain nombre de ressources extérieures, comme des données météo opensource.
+
+> http://openweathermap.org/ ou https://www.wunderground.com
+
+![interface graphique du logiciel node RED diffusé par IBM](NodeRED.jpg)
+
 ![fichier log de emonhub](emonhub.jpg)
 
 ![monitoring d'une chaufferie](chaufferie.jpg)
