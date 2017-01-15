@@ -1,6 +1,4 @@
-% ACRONYME DU PROJET : 
-
-% ** NOM DU PROJET :  smart grid thermique **
+% **  Vers des smartgrid thermiques.... **
 
 % Porteur de la proposition de projet : Cerema Centre Est/Département Laboratoire de Clermont-Ferrand (DLCF)
 +----------------------------+-------+
