@@ -4,9 +4,12 @@ NOM DU PROJET :  smart grid thermique
 
 Porteur de la proposition de projet : Cerema Centre Est/Département Laboratoire de Clermont-Ferrand (DLCF)
 
-<table>
-<tr>
-<td><img src=logos/Logo_Cerema_cle4e5868.jpg></td>
-<td><img src=logos/logo_tenerrdis.png></td>
-</tr>
-</table>
+
+![](logos/Logo_Cerema_cle4e5868.jpg)
+![](logos/logo_tenerrdis.png)
+![](logo_probayes.png)
+![](logo_université_Savoie.png)
+![](logoLocie_on.png)
+![](Eiffage_logo.png)
+
+***
