@@ -35,10 +35,12 @@ Emoncms a été développé pour s’intégrer parfaitement dans l’écosystèm
 
 > http://openweathermap.org/ ou https://www.wunderground.com
 
-![interface graphique du logiciel node RED diffusé par IBM](NodeRED.jpg)
+![interface graphique du logiciel opensource NodeRED diffusé par IBM](NodeRED.jpg)
+
+La connectivité avec le monde industriel n’a pas été laissée de côté, EmonHub étant doté d’un module permettant la communication avec les automates au format Modbus ou RS485 qui sont très répandus dans le domaine de la gestion technique du bâtiment.
 
 ![fichier log de emonhub](emonhub.jpg)
 
 ![monitoring d'une chaufferie](chaufferie.jpg)
 
-test
+Le laboratoire de Clermont-Ferrand utilise donc son propre site et ses équipements comme une plate-forme de tests grandeur nature dédiée au suivi et à la régulation énergétique, le monitoring temps réel permettant d’apprécier finement le besoin en énergie du bâtiment.
