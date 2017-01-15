@@ -11,8 +11,6 @@ Porteur de la proposition de projet : Cerema Centre Est/Département Laboratoir
 
 ![](logos/logo_probayes.png)
 
-![](logos/logo_université_Savoie.png)
-
 ![](logos/logoLocie_on.png)
 
 ![](logos/Eiffage_logo.png)
