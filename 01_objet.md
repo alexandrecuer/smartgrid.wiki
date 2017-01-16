@@ -1,6 +1,6 @@
 # 01 Objet du projet
 
-Le projet proposé focalise sur un défi majeur et crucial pour les services publics et les grands entreprises : améliorer l’efficacité énergétique des parcs immobiliers tertiaires. Le domaine bâtiment consomme près de la moitié de l'énergie finale en France. En Europe, on gaspille beaucoup d’énergie thermique du fait des pertes en ligne, à peu près autant qu’on en consomme, et seulement 15% du chauffage provient d’énergie renouvelable. 
+Le projet proposé focalise sur un défi majeur et crucial pour les services publics et les grandes entreprises : améliorer l’efficacité énergétique des parcs immobiliers tertiaires. Le domaine bâtiment consomme près de la moitié de l'énergie finale en France. En Europe, on gaspille beaucoup d’énergie thermique du fait des pertes en ligne, à peu près autant qu’on en consomme, et seulement 15% du chauffage provient d’énergie renouvelable. 
 
 Le programme cadre H2020, fixant les contours de la recherche et de l’innovation en Europe, insiste dans ses défis sociétaux sur les enjeux forts liés au chauffage et au refroidissement durable.
 
